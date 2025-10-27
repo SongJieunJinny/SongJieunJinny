@@ -2,8 +2,6 @@
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SongJieunJinny&layout=compact&theme=dracula)
 
-
-
 ### 🛠 Tech Stack  
 ![Java](https://img.shields.io/badge/Java-13.0.2-blue?logo=java)
 ![Spring](https://img.shields.io/badge/Spring-Framework-6DB33F?logo=spring)
@@ -11,6 +9,7 @@
 ![Tomcat](https://img.shields.io/badge/Tomcat-9.0-F8DC75?logo=apachetomcat)
 ![JSP](https://img.shields.io/badge/JSP-4.0-lightgrey)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5)
+
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript)
 ![jQuery](https://img.shields.io/badge/jQuery-3.7.1-0769AD?logo=jquery)
