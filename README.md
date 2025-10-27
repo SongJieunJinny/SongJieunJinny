@@ -42,4 +42,3 @@
 - 💡 JSP, Spring, 웹기반 이용가능한 프로그램들 학습 중  
 - 🎯 첫 개발 프로젝트: SNS 커뮤니티  
 - ✉️ Email: sgh9948@gmail.com
-- 📘 Notion Portfolio: 
